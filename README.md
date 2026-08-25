@@ -1,5 +1,5 @@
 # RESOLVE: A Multi-Resolution and Multi-Modal Dataset for Roadside Cooperative Perception
-[ECCV 2026] The official codebase for the paper "RESOLVE: A Multi-Resolution and Multi-Modal Dataset for Roadside Cooperative Perception"
+[ECCV 2026] The official codebase for the paper ["RESOLVE: A Multi-Resolution and Multi-Modal Dataset for Roadside Cooperative Perception"](https://arxiv.org/abs/2606.31895)
 
 ![RESOLVE Overview](assets/overview.jpg)
 
